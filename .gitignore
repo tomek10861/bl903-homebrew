@@ -1,0 +1,33 @@
+# Repo zawiera tylko własny kod i dokumentację. Dumpy, gry, SDK producenta,
+# datasheety i dane dostępowe zostają lokalnie.
+*.bin
+*.dfxz
+*.xmp
+*.elf
+*.dis
+*.raw
+*.u7s
+*.pdf
+*.a
+*.o
+*.zip
+*.7z
+*.dSYM/
+*.bmp
+!demo/*/assets/*.bmp
+/analysis/fs/
+/analysis/code/
+/analysis/xz/
+/sdk_ref/
+/third_party/
+/runs/
+demo/*/build/
+!demo/prebuilt/*.img
+emu/u7emu
+tools/esp_prog/.pio/
+tools/esp_prog/include/secrets.h
+secrets.env
+curlrc
+*.ovpn
+__pycache__/
+.DS_Store
